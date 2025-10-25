@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Calendar</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="nav-buttons">
+                <button onclick="prevPeriod()">Previous</button>
+                <button onclick="nextPeriod()">Next</button>
+                <button onclick="today()">Today</button>
+            </div>
+            <button class="view-toggle" onclick="toggleView()">Switch to Week View</button>
+        </div>
+        <div class="calendar-title" id="calendarTitle"></div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+    </div>
+
+    <div class="modal" id="eventModal">
+        <div class="modal-content">
+            <h2>Add Event</h2>
+            <input type="text" id="eventName" placeholder="Event Name">
+            <div class="modal-buttons">
+                <button class="btn-save" onclick="saveEvent()">Save</button>
+                <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
